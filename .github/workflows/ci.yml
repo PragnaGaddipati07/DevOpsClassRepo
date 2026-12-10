@@ -14,6 +14,6 @@ jobs:
           python3 -m venv .venv
           .venv/bin/pip install -r requirements.txt 
           .venv/bin/python -m unittest discover -s tests -v
-      - echo "Test completed successfully"
-      - echo "Publishing Secret {{ secrets.CLASS5_SECRET}}"
-      - echo "Publishing Variable {{ variables.CLASS5_SECRET}}"
+          echo "Test completed successfully"
+          echo "Publishing Secret {{ secrets.CLASS5_SECRET}}"
+          echo "Publishing Variable {{ variables.CLASS5_SECRET}}"
