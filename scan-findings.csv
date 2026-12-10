@@ -1,0 +1,4 @@
+finding,component,severity,exercise_context
+SYNTHETIC-1,HTTP parser,critical,Reachable through public requests; patched version available Fix now	Anyone can reach it and a patch exists, so update it to Developer
+SYNTHETIC-2,build-only compiler,high,Reported in build stage; investigate whether present in runtime image Check, then remove or accept	Only a risk if it is in the final image; if not, it is safe	DevOps
+SYNTHETIC-3,optional library,medium,No patch yet; reachability unknown; owner must investigate Monitor	No fix yet; remove it if not used, otherwise wait for a patch	Developer
