@@ -9,11 +9,16 @@ jobs:
   test:
     runs-on: ubuntu-24.04   
     steps:
-      - uses: actions/checkout@v7
+      - name: Checkout code
+        uses: actions/checkout@v7
       - run: |
           python3 -m venv .venv
           .venv/bin/pip install -r requirements.txt 
           .venv/bin/python -m unittest discover -s tests -v
+      - name: Publish secrets and variables
+        run: |
           echo "Test completed successfully"
           echo "Publishing Secret ${{ secrets.CLASS5_SECRET}}"
           echo "Publishing Variable ${{ vars.CLASS5_VARIABLE}}"
+
+          
